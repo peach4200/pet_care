@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# production and build outputs
+dist/
+build/
+
+# local env files
+.env
+.env*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# testing and type artifacts
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# deployment and editor state
+.vercel/
+.vscode/
+.idea/
+git-meta/
+.repo/
+
+# os files
+.DS_Store
+Thumbs.db

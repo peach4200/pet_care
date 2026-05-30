@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fffaf3;
+  color: #233034;
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .container-page {
+    width: min(1180px, calc(100% - 32px));
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-0 bg-ink px-5 py-3 font-bold text-white shadow-[0_12px_28px_rgba(35,48,52,.16)] transition-transform hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply border border-line bg-white text-ink shadow-none;
+  }
+
+  .section-head {
+    @apply mb-8 flex items-end justify-between gap-7 max-md:block;
+  }
+
+  .section-title {
+    @apply m-0 text-[clamp(28px,4vw,44px)] font-bold leading-tight tracking-normal;
+  }
+
+  .section-copy {
+    @apply m-0 max-w-[460px] text-muted max-md:mt-3;
+  }
+
+  .card {
+    @apply rounded-lg border border-line bg-white p-6 shadow-card;
+  }
+
+  .field-label {
+    @apply mb-4 grid gap-2 text-sm font-bold text-[#405257];
+  }
+
+  .field-control {
+    @apply min-h-12 w-full rounded-lg border border-line bg-[#fbfdfc] px-3.5 py-3 font-sans text-ink outline-none focus:border-mint-strong focus:ring-4 focus:ring-mint-strong/20;
+  }
+}
+
+@media (max-width: 520px) {
+  .container-page {
+    width: min(100% - 24px, 1180px);
+  }
+}
